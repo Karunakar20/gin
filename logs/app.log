@@ -1,0 +1,10 @@
+APP: 2026/12/12 22:29:16 databse.go:25: Database connection established successfully.
+APP: 2026/12/12 22:29:16 databse.go:36: Database connected and migrated successfully!
+APP: 2026/12/12 22:33:21 databse.go:25: Database connection established successfully.
+APP: 2026/12/12 22:33:21 databse.go:36: Database connected and migrated successfully!
+APP: 2026/12/12 22:35:04 databse.go:25: Database connection established successfully.
+APP: 2026/12/12 22:35:04 databse.go:36: Database connected and migrated successfully!
+APP: 2026/12/12 22:35:20 databse.go:25: Database connection established successfully.
+APP: 2026/12/12 22:35:20 databse.go:36: Database connected and migrated successfully!
+APP: 2026/12/12 22:35:34 databse.go:25: Database connection established successfully.
+APP: 2026/12/12 22:35:35 databse.go:36: Database connected and migrated successfully!
